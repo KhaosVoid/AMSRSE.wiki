@@ -14,7 +14,7 @@ See also:
 | ```6F49393E``` | Cutscenes / Tutorial Messages?                                                                  | 30       |
 | ```C1BED709``` | &lt;unknown&gt;                                                                                 | 28       |
 | ```BDBE58A1``` | &lt;unknown&gt;                                                                                 | 36       |
-| ```3814CFC7``` | Metroids Killed (By Type)                                                                       | 7        |
+| ```3814CFC7``` | [Metroids Killed (By Type)](https://github.com/KhaosVoid/AMSRSE/wiki/Metroids-Killed-(By-Type)) | 7        |
 | ```BC6C23CE``` | Teleport Stations Visited / Unlocked?                                                           | 24       |
 | ```63580F44``` | &lt;unknown&gt;                                                                                 | 63       |
 | ```FEBC51D5``` | Inventory                                                                                       | 34       |
