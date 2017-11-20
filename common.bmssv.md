@@ -6,7 +6,7 @@ See also:
 ## Block Manifest (based on 100% save):
 | Block ID       | Block Name                                                                                                         | # Chunks |
 |:--------------:|:------------------------------------------------------------------------------------------------------------------ | --------:|
-| ```D97207D2``` | [Items Collected (By Area)](https://github.com/KhaosVoid/AMSRSE/wiki/Items-Collected-(By-Area)-%5Bcommon.bmssv%5D) | 10       |
+| ```D97207D2``` | [Items Collected (By Area)](https://github.com/KhaosVoid/AMSRSE/wiki/Items-Collected-(By-Area)) | 10       |
 | ```CB17C79F``` | &lt;unknown&gt;                                                                                                    | 30       |
 | ```C72341EA``` | Misc Data                                                                                                          | 73       |
 | ```68E39AC0``` | &lt;unknown&gt;                                                                                                    | 41       |
