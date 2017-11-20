@@ -16,7 +16,7 @@ This section sets the current/maximum Energy, Aeion Energy, Missiles, Super Miss
 ### Loadout
 ![Loadout](https://github.com/KhaosVoid/AMSRSE/blob/master/Screenshots/loadout.png?raw=true)
 
-Provides a series of toggle buttons that allow enabling/disabling beams, suits and other equipment.
+Provides a series of toggle buttons that allow enabling/disabling beams, suits and other equipment. Power Beam, Missile, Super Missile and Power Bomb cannot be toggled as the Power Beam is unremovable and the Missiles/Power Bomb are 'acquired' based on the maximum being greater than 0.
 
 ### Aeion Abilities & Metroid Information
 ![Aeion-Misc](https://github.com/KhaosVoid/AMSRSE/blob/master/Screenshots/aeion-misc.png?raw=true)
