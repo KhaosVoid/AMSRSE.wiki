@@ -17,6 +17,6 @@
     * [Metroids Killed (By Type)](https://github.com/KhaosVoid/AMSRSE/wiki/Metroids-Killed-(By-Type))
     * [Teleport Stations Visited or Unlocked?](https://github.com/KhaosVoid/AMSRSE/wiki/Teleport-Stations-Visited-or-Unlocked%3F)
     * ```63580F44```
-    * ```FEBC51D5```
+    * [Inventory](https://github.com/KhaosVoid/AMSRSE/wiki/Inventory)
   * pkprfl.bmssv
   * samus.bmssv
