@@ -2,7 +2,7 @@ NOTE: The values for enabling/disabling Beams, Morph Ball Bomb, Suits, and Equip
 
 | Chunk ID       | Data Type      | Value             | Description            |
 |:--------------:|:--------------:|:----------------- |:---------------------- |
-| ```C59C2CEE``` | ```Block ID``` | ```CB 17 C7 9F``` | Block ID               |
+| ```C59C2CEE``` | ```Block ID``` | ```FE BC 61 D5``` | Block ID               |
 | ```09E50EEE``` | ```Float32```  | 50                | Total Metroids         |
 | ```55F1D6B6``` | ```Float32```  | 264               | Max Missiles           |
 | ```FE981519``` | ```Float32```  | 50                | Metroids Killed        |
