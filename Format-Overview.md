@@ -3,7 +3,7 @@ Outlines the overall format for the file, block, and chunk structure.
 See also:
 * [Known Data Types](https://github.com/KhaosVoid/AMSRSE/wiki/Known-Data-Types)
 * [Known Block IDs](https://github.com/KhaosVoid/AMSRSE/wiki/Known-Block-IDs)
-* Known Chunk IDs
+* [Known Chunk IDs](https://github.com/KhaosVoid/AMSRSE/wiki/Known-Chunk-IDs)
 
 ## File Format:
 | Name             | Length     | Data Type    |
