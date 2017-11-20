@@ -8,7 +8,7 @@
   * [common.bmssv](https://github.com/KhaosVoid/AMSRSE/wiki/common.bmssv)
     * [Items Collected (By Area)](https://github.com/KhaosVoid/AMSRSE/wiki/Items-Collected-(By-Area))
     * [CB17C79F]
-    * Misc Data
+    * [Misc Data](https://github.com/KhaosVoid/AMSRSE/wiki/Misc-Data)
     * [68E39AC0]
     * Save / Spawn Location
     * Cutscenes / Tutorial Messages?
