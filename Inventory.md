@@ -1,3 +1,5 @@
+NOTE: The values for enabling/disabling Beams, Morph Ball Bomb, Suits, and Equipment are ```boolean``` values stored as a ```float```. 0 for ```false``` and 1 for ```true```.
+
 | Chunk ID       | Data Type      | Value             | Description            |
 |:--------------:|:--------------:|:----------------- |:---------------------- |
 | ```C59C2CEE``` | ```Block ID``` | ```CB 17 C7 9F``` | Block ID               |
