@@ -1,3 +1,10 @@
+Outlines the overall format for the file, block, and chunk structure.
+
+See also:
+* Known Data Types
+* Known Blocks IDs
+* Known Chunk IDs
+
 ## File Format:
 | Name             | Length     | Data Type    |
 |:---------------- |:----------:|:------------:|
