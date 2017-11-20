@@ -1,1 +1,1 @@
-test
+* [Home](https://github.com/KhaosVoid/AMSRSE/wiki)
