@@ -6,7 +6,7 @@
     * [Known Block IDs](https://github.com/KhaosVoid/AMSRSE/wiki/Known-Block-IDs)
     * [Known Chunk IDs](https://github.com/KhaosVoid/AMSRSE/wiki/Known-Chunk-IDs)
   * [common.bmssv](https://github.com/KhaosVoid/AMSRSE/wiki/common.bmssv)
-    * Items Collected (By Area)
+    * [Items Collected (By Area)](https://github.com/KhaosVoid/AMSRSE/wiki/Items-Collected-(By-Area))
     * [CB17C79F]
     * Misc Data
     * [68E39AC0]
