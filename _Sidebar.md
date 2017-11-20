@@ -3,6 +3,7 @@
 * [BMSSV](https://github.com/KhaosVoid/AMSRSE/wiki/Binary-Mercury-Steam-Save)
   * [Format Overview](https://github.com/KhaosVoid/AMSRSE/wiki/Format-Overview)
     * [Known Data Types](https://github.com/KhaosVoid/AMSRSE/wiki/Known-Data-Types)
+    * [Known Block IDs](https://github.com/KhaosVoid/AMSRSE/wiki/Known-Block-IDs)
   * [common.bmssv](https://github.com/KhaosVoid/AMSRSE/wiki/common.bmssv)
     * Items Collected (By Area)
     * [CB17C79F]
