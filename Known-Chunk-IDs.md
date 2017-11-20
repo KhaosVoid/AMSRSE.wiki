@@ -1,10 +1,53 @@
 Listed below are the currently identified Chunk IDs:
 
-| Chunk ID        | Bytes             |
-|:--------------- |:-----------------:|
-| Block ID        | ```C5 9C 2C EE``` |
-| Total Metroids  | ```09 E5 0E EE``` |
-| Max Missiles    | ```55 F1 D6 B6``` |
-| Metroids Killed | ```F3 98 15 19``` |
-| Max Energy      | ```70 83 38 90``` |
-| Max Power Bombs | ```E9 87 77 35``` |
+| Chunk ID             | Bytes             |
+|:-------------------- |:-----------------:|
+| BlockID              | ```C5 9C 2C EE``` |
+| TotalMetroids        | ```09 E5 0E EE``` |
+| MaxMissiles          | ```55 F1 D6 B6``` |
+| MetroidsKilled       | ```FE 98 15 19``` |
+| MaxEnergy            | ```70 83 38 90``` |
+| MaxPowerBombs        | ```E9 87 77 35``` |
+| MaxSuperMissiles     | ```CB A0 FF DF``` |
+| IceBeam              | ```77 56 1E 39``` |
+| MaxAeionEnergy       | ```9B D1 2C 5A``` |
+| CurrentEnergy        | ```73 3C 15 CE``` |
+| CurrentMissiles      | ```42 CE D4 2A``` |
+| CurrentSuperMissiles | ```45 5A 1D 6A``` |
+| CurrentPowerBombs    | ```B0 74 A1 EE``` |
+| HighJumpBoots        | ```63 4D C5 41``` |
+| ScrewAttack          | ```20 04 62 96``` |
+| SpaceJump            | ```19 4F 3B AA``` |
+| MorphBall            | ```EA 9E 38 2B``` |
+| ScanPulse            | ```57 6E 48 03``` |
+| CurrentAeionEnergy   | ```B9 80 5F 37``` |
+| SpringBall           | ```A9 FB 07 78``` |
+| CurrentMetroidDNA    | ```46 2D 24 63``` |
+| ChargeBeam           | ```A3 44 23 D9``` |
+| MorphBallBomb        | ```03 FD A5 8A``` |
+| SpiderBall           | ```06 F5 8B 9C``` |
+| LightningArmor       | ```7D 14 58 10``` |
+| VariaSuit            | ```F7 E0 6C 74``` |
+| WaveBeam             | ```8E 72 72 BA``` |
+| BeamBurst            | ```5C BD 3A 2B``` |
+| GrappleBeam          | ```CB B3 72 C9``` |
+| SpazerBeam           | ```CB 79 05 19``` |
+| PhaseDrift           | ```48 71 DB B7``` |
+| PlasmaBeam           | ```D5 5B 97 14``` |
+| GravitySuit          | ```99 9D AC AD``` |
+| BabyMetroid          | ```E6 E8 EC B4``` |
+| Surface              | ```1F 6E 32 DA``` |
+| Area1                | ```1D D4 CC 59``` |
+| Area2                | ```9A 34 61 E1``` |
+| Area3                | ```E7 94 05 89``` |
+| Area4                | ```D5 F3 4B 4B``` |
+| Area5                | ```2F B3 82 9B``` |
+| Area6                | ```52 13 E6 F3``` |
+| Area7                | ```77 DB 0B AC``` |
+| Area8                | ```DE D6 C2 83``` |
+| AlphaMetroids        | ```91 E9 DE EE``` |
+| GammaMetroids        | ```8A 00 7D FA``` |
+| ZetaMetroids         | ```D2 2B F1 45``` |
+| OmegaMetroids        | ```C1 4D 27 74``` |
+| NormalMetroids       | ```7B 7D 79 6F``` |
+| MetroidQueen         | ```41 64 D3 9C``` |
