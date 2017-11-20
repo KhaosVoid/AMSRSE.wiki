@@ -17,4 +17,4 @@ See also:
 | ```3814CFC7``` | [Metroids Killed (By Type)](https://github.com/KhaosVoid/AMSRSE/wiki/Metroids-Killed-(By-Type))                             | 7        |
 | ```BC6C23CE``` | [Teleport Stations Visited or Unlocked?](https://github.com/KhaosVoid/AMSRSE/wiki/Teleport-Stations-Visited-or-Unlocked%3F) | 24       |
 | ```63580F44``` | &lt;unknown&gt;                                                                                                             | 63       |
-| ```FEBC51D5``` | Inventory                                                                                                                   | 34       |
+| ```FEBC51D5``` | [Inventory](https://github.com/KhaosVoid/AMSRSE/wiki/Inventory)                                                             | 34       |
