@@ -1,1 +1,1 @@
-Copyright &copy; KhaosVoid 2017
+KhaosVoid
