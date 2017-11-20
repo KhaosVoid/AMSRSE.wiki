@@ -1,7 +1,6 @@
 This section outlines the currently known blocks and chunks for each BMSSV file pertaining to a profile.
-
+* [Format Overview](https://github.com/KhaosVoid/AMSRSE/wiki/Format-Overview)
 * [common.bmssv](https://github.com/KhaosVoid/AMSRSE/wiki/common.bmssv) (Contains most of the save data pertaining to the profile)
-  * [Format Overview](https://github.com/KhaosVoid/AMSRSE/wiki/Format-Overview-%5Bcommon.bmssv%5D)
   * ```D97207D2``` Items Collected (By Area)
   * ```CB17C79F``` &lt;unknown&gt;
   * ```C72341EA``` Misc Data
