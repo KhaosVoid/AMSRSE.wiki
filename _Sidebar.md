@@ -14,7 +14,7 @@
     * Cutscenes / Tutorial Messages?
     * ```C1BED709```
     * ```BDBE58A1```
-    * Metroids Killed (By Type)
+    * [Metroids Killed (By Type)](https://github.com/KhaosVoid/AMSRSE/wiki/Metroids-Killed-(By-Type))
     * Teleport Stations Visited / Unlocked?
     * ```63580F44```
     * ```FEBC51D5```
