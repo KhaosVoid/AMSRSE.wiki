@@ -10,25 +10,17 @@
 | Number of Chunks | 0x04 Int32 Big Endian |
 | Chunk            | 0x??                  |
 
-## Chunk Format (typical):
+## Chunk Format (Block ID):
 | Name             | Value                 |
 | ----------------:|:--------------------- |
 | Chunk ID         | 0x04                  |
 | Data Type        | 0x01                  |
 | Chunk Data       | 0x04                  |
 
-## Block Manifest (based on 100% save):
-| Block ID       | Block Name                            | # Chunks |
-|:--------------:|:------------------------------------- | --------:|
-| ```D97207D2``` | Items Collected (By Area)             | 10       |
-| ```CB17C79F``` | &lt;unknown&gt;                       | 30       |
-| ```C72341EA``` | Misc Data                             | 73       |
-| ```68E39AC0``` | &lt;unknown&gt;                       | 41       |
-| ```1C421E97``` | Save / Spawn Location                 | 5        |
-| ```6F49393E``` | Cutscenes / Tutorial Messages?        | 30       |
-| ```C1BED709``` | &lt;unknown&gt;                       | 28       |
-| ```BDBE58A1``` | &lt;unknown&gt;                       | 36       |
-| ```3814CFC7``` | Metroids Killed (By Type)             | 7        |
-| ```BC6C23CE``` | Teleport Stations Visited / Unlocked? | 24       |
-| ```63580F44``` | &lt;unknown&gt;                       | 63       |
-| ```FEBC51D5``` | Inventory                             | 34       |
+## Chunk Format (UInt8Array)
+| Name         | Length | Data Type    |
+| ------------:|:------:|:------------:|
+| Chunk ID     | 0x04   | ```byte[]``` |
+| Data Type    | 0x01   | ```byte```   |
+| Array Length | 0x04   | ```UInt32``` |
+| Chunk Data   | 0x??   | ```byte[]``` |
