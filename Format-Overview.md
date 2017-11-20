@@ -2,7 +2,7 @@ Outlines the overall format for the file, block, and chunk structure.
 
 See also:
 * [Known Data Types](https://github.com/KhaosVoid/AMSRSE/wiki/Known-Data-Types)
-* Known Block IDs
+* [Known Block IDs](https://github.com/KhaosVoid/AMSRSE/wiki/Known-Block-IDs)
 * Known Chunk IDs
 
 ## File Format:
