@@ -2,7 +2,7 @@
 * [SaveDataReaderProto](https://github.com/KhaosVoid/AMSRSE/wiki/SaveDataReaderProto)
 * [BMSSV](https://github.com/KhaosVoid/AMSRSE/wiki/Binary-Mercury-Steam-Save)
   * [common.bmssv](https://github.com/KhaosVoid/AMSRSE/wiki/common.bmssv)
-    * Format Overview
+    * [Format Overview](https://github.com/KhaosVoid/AMSRSE/wiki/Format-Overview)
     * Items Collected (By Area)
     * [CB17C79F]
     * Misc Data
