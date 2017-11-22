@@ -10,7 +10,7 @@
     * ```CB17C79F```
     * [Misc Data](https://github.com/KhaosVoid/AMSRSE/wiki/Misc-Data)
     * ```68E39AC0```
-    * Save / Spawn Location
+    * [Save and Spawn Location](https://github.com/KhaosVoid/AMSRSE/wiki/Save-and-Spawn-Location)
     * Cutscenes / Tutorial Messages?
     * ```C1BED709```
     * ```BDBE58A1```
