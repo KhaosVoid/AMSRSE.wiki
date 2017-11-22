@@ -10,7 +10,7 @@ See also:
 | ```CB17C79F``` | &lt;unknown&gt;                                                                                                             | 30       |
 | ```C72341EA``` | [Misc Data](https://github.com/KhaosVoid/AMSRSE/wiki/Misc-Data)                                                             | 73       |
 | ```68E39AC0``` | &lt;unknown&gt;                                                                                                             | 41       |
-| ```1C421E97``` | Save / Spawn Location                                                                                                       | 5        |
+| ```1C421E97``` | [Save and Spawn Location](https://github.com/KhaosVoid/AMSRSE/wiki/Save-and-Spawn-Location)                                 | 5        |
 | ```6F49393E``` | Cutscenes / Tutorial Messages?                                                                                              | 30       |
 | ```C1BED709``` | &lt;unknown&gt;                                                                                                             | 28       |
 | ```BDBE58A1``` | &lt;unknown&gt;                                                                                                             | 36       |
