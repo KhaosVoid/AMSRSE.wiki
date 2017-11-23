@@ -19,4 +19,4 @@
     * ```63580F44```
     * [Inventory](https://github.com/KhaosVoid/AMSRSE/wiki/Inventory)
   * pkprfl.bmssv
-  * samus.bmssv
+  * [samus.bmssv](https://github.com/KhaosVoid/AMSRSE/wiki/samus.bmssv)
