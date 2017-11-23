@@ -22,3 +22,4 @@
   * [samus.bmssv](https://github.com/KhaosVoid/AMSRSE/wiki/samus.bmssv)
     * [Surface Map Data & Flags](https://github.com/KhaosVoid/AMSRSE/wiki/Surface-Map-Data-&-Flags)
     * [Area 1 Map Data & Flags](https://github.com/KhaosVoid/AMSRSE/wiki/Area-1-Map-Data-&-Flags)
+    * [Area 2 Flags](https://github.com/KhaosVoid/AMSRSE/wiki/Area-2-Flags)
