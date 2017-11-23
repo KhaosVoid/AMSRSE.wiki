@@ -1,3 +1,5 @@
+NOTE: Not all information is displayed here. Identification of all the chunks is not yet complete.
+
 | Chunk ID       | Data Type      | Value                            | Description                   |
 |:--------------:|:--------------:|:-------------------------------- |:----------------------------- |
 | ```C59C2CEE``` | ```Block ID``` | ```C7 23 41 EA```                | Block ID                      |
