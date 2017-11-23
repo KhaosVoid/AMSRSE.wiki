@@ -20,3 +20,4 @@
     * [Inventory](https://github.com/KhaosVoid/AMSRSE/wiki/Inventory)
   * pkprfl.bmssv
   * [samus.bmssv](https://github.com/KhaosVoid/AMSRSE/wiki/samus.bmssv)
+    * [Surface Map Data & Flags](https://github.com/KhaosVoid/AMSRSE/wiki/Surface-Map-Data-&-Flags)
