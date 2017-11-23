@@ -9,3 +9,4 @@ NOTE: Not all information is displayed here. Identification of all the blocks is
 | Block ID       | Block Name                                                                                    | # Chunks |
 |:--------------:|:--------------------------------------------------------------------------------------------- | --------:|
 | ```18C37D14``` | [Surface Map Data & Flags](https://github.com/KhaosVoid/AMSRSE/wiki/Surface-Map-Data-&-Flags) | ???      |
+| ```AE40A635``` | [Area 1 Map Data & Flags](https://github.com/KhaosVoid/AMSRSE/wiki/Area-1-Map-Data-&-Flags)   | ???      |
