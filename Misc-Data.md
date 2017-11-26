@@ -36,3 +36,6 @@ NOTE: Not all information is displayed here. Identification of all the chunks is
 | ```40012D3D``` | ```String```   | LE_ChozoUnlockAreaDNA            | Current Event?                          |
 | ```B7DF5468``` | ```String```   | s000_surface                     | Current Event Location?                 |
 | ```F0618E15``` | ```UInt8```    | 1                                | Area 1: Alpha Metroid (Electric) Killed |
+| ```4A30878C``` | ```UInt8```    | 1                                | Area 1: Alpha Metroid (Electric) Killed |
+| ```DC0080FB``` | ```UInt8```    | 1                                | Area 1: Alpha Metroid (Electric) Killed |
+| ```7F95E465``` | ```UInt8```    | 1                                | Area 1: Alpha Metroid (Electric) Killed |
