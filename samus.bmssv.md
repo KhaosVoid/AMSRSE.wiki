@@ -13,3 +13,4 @@ NOTE: Not all information is displayed here. Identification of all the blocks is
 | ```FE6CA524``` | [Area 2 Flags](https://github.com/KhaosVoid/AMSRSE/wiki/Area-2-Flags)                         | ???      |
 | ```FF268D99``` | [Area 3 Flags](https://github.com/KhaosVoid/AMSRSE/wiki/Area-3-Flags)                         | ???      |
 | ```45BA2C0D``` | [Area 4 Flags](https://github.com/KhaosVoid/AMSRSE/wiki/Area-4-Flags)                         | ???      |
+| ```14DC07A1``` | [Area 5 Flags](https://github.com/KhaosVoid/AMSRSE/wiki/Area-5-Flags)                         | ???      |
