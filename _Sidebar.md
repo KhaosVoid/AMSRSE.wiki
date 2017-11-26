@@ -25,3 +25,4 @@
     * [Area 2 Flags](https://github.com/KhaosVoid/AMSRSE/wiki/Area-2-Flags)
     * [Area 3 Flags](https://github.com/KhaosVoid/AMSRSE/wiki/Area-3-Flags)
     * [Area 4 Flags](https://github.com/KhaosVoid/AMSRSE/wiki/Area-4-Flags)
+    * [Area 5 Flags](https://github.com/KhaosVoid/AMSRSE/wiki/Area-5-Flags)
