@@ -27,3 +27,4 @@
     * [Area 4 Flags](https://github.com/KhaosVoid/AMSRSE/wiki/Area-4-Flags)
     * [Area 5 Flags](https://github.com/KhaosVoid/AMSRSE/wiki/Area-5-Flags)
     * [Area 6 Map Data & Flags](https://github.com/KhaosVoid/AMSRSE/wiki/Area-6-Map-Data-&-Flags)
+    * [Area 7 Map Data & Flags](https://github.com/KhaosVoid/AMSRSE/wiki/Area-7-Map-Data-&-Flags)
