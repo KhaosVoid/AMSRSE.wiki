@@ -1,0 +1,13 @@
+NOTE: Not all information is displayed here. Identification of all the chunks is not yet complete.
+
+| Chunk ID       | Data Type      | Value             | Description                                                                                                                                                                    |
+|:--------------:|:--------------:|:----------------- |:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| ```C59C2CEE``` | ```Block ID``` | ```1C EC AA 1A``` | Block ID                                                                                                                                                                       |
+| ```2909989D``` | ```UInt8[]```  | byte[] Array      | Map Data: Visited / Scanned Rooms                                                                                                                                              |
+| ```62F55238``` | ```UInt8```    | 1                 | Enables / disables purple liquid<br />for the first part of Area 6.                                                                                                            |
+| ```A7C9DF01``` | ```UInt8```    | 1                 | Enables / disables purple liquid<br />for the second part of Area 6.<br />Also enables elevator to Area 7.                                                                     |
+| ```7667621B``` | ```UInt32```   | 0                 | Returned number of DNA<br />to the first Metroid Altar.                                                                                                                        |
+| ```B35BEF22``` | ```UInt32```   | 0                 | Returned number of DNA<br />to the second Metroid Altar.                                                                                                                       |
+| ```2FDD24AF``` | ```UInt8```    | 0                 | Is first Metroid Altar platform<br />dormant (disabled)?<br />This would be set to 1<br />when all Metroid DNA is returned.                                                    |
+| ```C35A8E73``` | ```UInt8```    | 0                 | Has second Metroid Altar platform<br />been visited (enabled)?<br />This would be set to 1<br />when previous altar has been<br />completed and 2nd altar has<br />been found. |
+| ```2C661344``` | ```UInt8```    | 0                 | Is second Metroid Altar<br />platform dormant (disabled)?<br />This would be set to 1<br />when all Metroid DNA is returned.                                                   |
