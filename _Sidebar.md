@@ -19,6 +19,8 @@
     * ```63580F44```
     * [Inventory](https://github.com/KhaosVoid/AMSRSE/wiki/Inventory)
   * [pkprfl.bmssv](https://github.com/KhaosVoid/AMSRSE/wiki/pkprfl.bmssv)
+    * [Unlockables & Game Difficulty](https://github.com/KhaosVoid/AMSRSE/wiki/Unlockables-&-Game-Difficulty)
+    * ```C72341EA```
   * [samus.bmssv](https://github.com/KhaosVoid/AMSRSE/wiki/samus.bmssv)
     * [Surface Map Data & Flags](https://github.com/KhaosVoid/AMSRSE/wiki/Surface-Map-Data-&-Flags)
     * [Area 1 Map Data & Flags](https://github.com/KhaosVoid/AMSRSE/wiki/Area-1-Map-Data-&-Flags)
