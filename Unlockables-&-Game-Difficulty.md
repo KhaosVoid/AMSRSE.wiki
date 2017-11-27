@@ -5,14 +5,14 @@
 | ```CC2AD469``` | ```UInt32```   | 5                 |                                                         |
 | ```C093C90B``` | ```UInt32```   | 0                 | Difficulty:<br />0 = Easy, 1 = Hard, 2 = Fusion         |
 | ```D91DFDA0``` | ```UInt8```    | 0                 | Unlock Energy Reserve Tank                              |
-| ```6F73FBEA``` | ```UInt8```    | 0                 | Is Energy Reserve Tank full?                            |
+| ```6F73FBEA``` | ```UInt8```    | 0                 | Is Energy Reserve Tank full                             |
 | ```BC1556C6``` | ```UInt8```    | 1                 | Unlock Aeion Energy Reserve Tank                        |
-| ```05EFDCBE``` | ```UInt8```    | 1                 | Is Aeion Energy Reserve Tank full?                      |
+| ```05EFDCBE``` | ```UInt8```    | 1                 | Is Aeion Energy Reserve Tank full                       |
 | ```D281B2D7``` | ```UInt8```    | 0                 | Unlock Missile Reserve Tank                             |
-| ```C83950F4``` | ```UInt8```    | 0                 | Is Missile Reserve Tank full?                           |
-| ```C6834964``` | ```UInt8```    | 1                 | Unlocks Amiibo functionality?                           |
+| ```C83950F4``` | ```UInt8```    | 0                 | Is Missile Reserve Tank full                            |
+| ```C6834964``` | ```UInt8```    | 1                 | Unlocks Amiibo functionality                            |
 | ```54E0086B``` | ```UInt8```    | 1                 |                                                         |
-| ```AB0621AC``` | ```UInt8```    | 1                 | Has Amiibo option unlocked<br />message been displayed? |
+| ```AB0621AC``` | ```UInt8```    | 1                 | Has Amiibo option unlocked<br />message been displayed  |
 | ```7E1BD4B3``` | ```UInt8```    | 1                 | Is game complete or New Game+                           |
 | ```1137EAA7``` | ```UInt8```    | 1                 |                                                         |
 | ```E7B55D67``` | ```UInt8```    | 1                 | Unlock Metroid 2 Gallery                                |
