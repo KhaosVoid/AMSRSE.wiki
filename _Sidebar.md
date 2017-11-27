@@ -18,7 +18,7 @@
     * [Teleport Stations Visited or Unlocked?](https://github.com/KhaosVoid/AMSRSE/wiki/Teleport-Stations-Visited-or-Unlocked%3F)
     * ```63580F44```
     * [Inventory](https://github.com/KhaosVoid/AMSRSE/wiki/Inventory)
-  * pkprfl.bmssv
+  * [pkprfl.bmssv](https://github.com/KhaosVoid/AMSRSE/wiki/pkprfl.bmssv)
   * [samus.bmssv](https://github.com/KhaosVoid/AMSRSE/wiki/samus.bmssv)
     * [Surface Map Data & Flags](https://github.com/KhaosVoid/AMSRSE/wiki/Surface-Map-Data-&-Flags)
     * [Area 1 Map Data & Flags](https://github.com/KhaosVoid/AMSRSE/wiki/Area-1-Map-Data-&-Flags)
