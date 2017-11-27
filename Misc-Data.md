@@ -15,12 +15,12 @@ NOTE: Not all information is displayed here. Identification of all the chunks is
 | ```0E308714``` | ```String```   | [!:#GUI_MISC003] / 08:36:42 / 0% | StringFmt for Load Screen?              |
 | ```740158CE``` | ```String```   |                                  |                                         |
 | ```1D484F69``` | ```Float32```  | 31002.07421875                   | Mission Time (seconds)                  |
-| ```D91DFDA0``` | ```UInt8```    | 1                                |                                         |
-| ```6F73FBEA``` | ```UInt8```    | 1                                |                                         |
-| ```BC1556C6``` | ```UInt8```    | 1                                |                                         |
-| ```05EFDCBE``` | ```UInt8```    | 1                                |                                         |
-| ```D281B2D7``` | ```UInt8```    | 1                                |                                         |
-| ```C83950F4``` | ```UInt8```    | 1                                |                                         |
+| ```D91DFDA0``` | ```UInt8```    | 1                                | Unlock Energy Reserve Tank              |
+| ```6F73FBEA``` | ```UInt8```    | 1                                | Is Energy Reserve Tank full             |
+| ```BC1556C6``` | ```UInt8```    | 1                                | Unlock Aeion Energy Reserve Tank        |
+| ```05EFDCBE``` | ```UInt8```    | 1                                | Is Aeion Energy Reserve Tank full       |
+| ```D281B2D7``` | ```UInt8```    | 1                                | Unlock Missile Reserve Tank             |
+| ```C83950F4``` | ```UInt8```    | 1                                | Is Missile Reserve Tank full            |
 | ```C6834964``` | ```UInt8```    | 1                                | Unlocks Amiibo functionality            |
 | ```1F6E32DA``` | ```UInt32```   | 14                               | Surface Collected Items                 |
 | ```1DD4CC59``` | ```UInt32```   | 14                               | Area 1 Collected Items                  |
