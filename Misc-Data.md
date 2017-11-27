@@ -21,20 +21,20 @@ NOTE: Not all information is displayed here. Identification of all the chunks is
 | ```05EFDCBE``` | ```UInt8```    | 1                                |                                         |
 | ```D281B2D7``` | ```UInt8```    | 1                                |                                         |
 | ```C83950F4``` | ```UInt8```    | 1                                |                                         |
-| ```C6834964``` | ```UInt8```    | 1                                |                                         |
-| ```1F6E32DA``` | ```UInt32```   | 14                               | Surface Collected Items?                |
-| ```1DD4CC59``` | ```UInt32```   | 14                               | Area 1 Collected Items?                 |
-| ```9A3461E1``` | ```UInt32```   | 18                               | Area 2 Collected Items?                 |
-| ```E7940589``` | ```UInt32```   | 21                               | Area 3 Collected Items?                 |
-| ```D5F34B4B``` | ```UInt32```   | 21                               | Area 4 Collected Items?                 |
-| ```2FB3829B``` | ```UInt32```   | 23                               | Area 5 Collected Items?                 |
-| ```5213E6F3``` | ```UInt32```   | 12                               | Area 6 Collected Items?                 |
-| ```77DB0BAC``` | ```UInt32```   | 13                               | Area 7 Collected Items?                 |
-| ```DED6C283``` | ```UInt32```   | 14                               | Area 8 Collected Items?                 |
+| ```C6834964``` | ```UInt8```    | 1                                | Unlocks Amiibo functionality            |
+| ```1F6E32DA``` | ```UInt32```   | 14                               | Surface Collected Items                 |
+| ```1DD4CC59``` | ```UInt32```   | 14                               | Area 1 Collected Items                  |
+| ```9A3461E1``` | ```UInt32```   | 18                               | Area 2 Collected Items                  |
+| ```E7940589``` | ```UInt32```   | 21                               | Area 3 Collected Items                  |
+| ```D5F34B4B``` | ```UInt32```   | 21                               | Area 4 Collected Items                  |
+| ```2FB3829B``` | ```UInt32```   | 23                               | Area 5 Collected Items                  |
+| ```5213E6F3``` | ```UInt32```   | 12                               | Area 6 Collected Items                  |
+| ```77DB0BAC``` | ```UInt32```   | 13                               | Area 7 Collected Items                  |
+| ```DED6C283``` | ```UInt32```   | 14                               | Area 8 Collected Items                  |
 | ```1A0AC730``` | ```UInt8```    | 1                                | Surface: Alpha Metroid Killed           |
 | ```A4EDC5C7``` | ```UInt32```   | 1                                | Remaining Metroid DNA (UI)              |
-| ```40012D3D``` | ```String```   | LE_ChozoUnlockAreaDNA            | Current Event?                          |
-| ```B7DF5468``` | ```String```   | s000_surface                     | Current Event Location?                 |
+| ```40012D3D``` | ```String```   | LE_ChozoUnlockAreaDNA            | Current Event                           |
+| ```B7DF5468``` | ```String```   | s000_surface                     | Current Event Location                  |
 | ```F0618E15``` | ```UInt8```    | 1                                | Area 1: Alpha Metroid (Electric) Killed |
 | ```4A30878C``` | ```UInt8```    | 1                                | Area 1: Alpha Metroid (Electric) Killed |
 | ```DC0080FB``` | ```UInt8```    | 1                                | Area 1: Alpha Metroid (Electric) Killed |
